@@ -1,0 +1,13 @@
+Python : 3.13.9
+OS     : Windows-10-10.0.19045-SP0
+CUDA   : False | Device count: 0
+----------------------------------------
+torch       : 2.11.0
+torchvision : 0.26.0
+torchaudio  : 2.11.0
+timm        : not installed
+sklearn     : 1.7.2
+pandas      : 2.3.3
+numpy       : 2.3.5
+matplotlib  : 3.10.6
+seaborn     : 0.13.2
